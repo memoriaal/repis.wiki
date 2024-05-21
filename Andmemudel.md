@@ -1,5 +1,5 @@
-## Asjassepuutuvad andmebaasid
-* ### repis
+# Asjassepuutuvad andmebaasid
+* ## repis
   Põhifunktsionaalsust kandev andmebaas, olulisi tabeleid:
   * kirjed
   * allikad
@@ -10,29 +10,29 @@
   * log_msg
   * z_queue
 
-* ### import
+* ## import
   Erinevatest allikatest pärit andmebaasid, olulisi tabeleid:
   * pereregister
   * rahvastikuregister
   * repr_kart
 
-* ### aruanded
+* ## aruanded
   Baas, mis koosneb tabelvaadetest (aruandetabelid) ja funktsioonidest. Mõned näited:
-  * #### Andmekvaliteedi aruanded:
+  * ### Andmekvaliteedi aruanded:
     * eesnimeta_persoonid
     * hermafrodiidid - nimed, mida on kasutatud nii meeste, kui naiste puhul
     * topelt_kivikirjed
-  * #### Statistika:
+  * ### Statistika:
     * pogenikud_elukoht_vanus_sugu
 
-* ### asukohad39
+* ## asukohad39
   '39 aasta haldusreformi asukohad. Tabelid:
   * asukohad39 - asukohtade indeks
   * PR_vs_asukohad39 - Pereregistri omavalitsuste vastavustabel
   * aadressid_vs_asukohad39 - meelevaldsete asukohatekstide vastavustabel
 
-* ### pub
+* ## pub
   Avaldamiseks mõeldud agregatsioonitabelid - kogu info, mis siia satub, peab tohtima olla avalik
 
-* ### backups
-* ### maintenance
+* ## backups
+* ## maintenance
