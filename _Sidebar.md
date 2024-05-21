@@ -1,2 +1,2 @@
 * [Home](../)
-* [Data model](../datamodel)
+* [Data model](../Data-Model)
