@@ -1,3 +1,3 @@
-* foo
+* [Home](/)
 * bar
 baz
