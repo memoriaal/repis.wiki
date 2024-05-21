@@ -1,2 +1,2 @@
-* [Home](../)
-* [Data model](../Data-Model)
+* [Home](/memoriaal/repis/wiki)
+* [Data model](/memoriaal/repis/wiki/Data-Model)
