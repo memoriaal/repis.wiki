@@ -1,3 +1,2 @@
-* [Home](/)
-* bar
-baz
+* [Home](../)
+* [Data model](../datamodel)
