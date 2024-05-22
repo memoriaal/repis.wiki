@@ -14,4 +14,10 @@ Andmebaasis on kahte sorti aruannete tabelvaateid:
   **Loogika**:
   > Kirjete tabelist grupeerime persoonide normeeritud elukohtade ja sugude kaupa
 
+
 ## [Majapidamiseks](https://github.com/memoriaal/repis/wiki/Andmemudel#andmekvaliteedi-aruanded)
+
+Osad neist on vigade või potentsiaalsete vigade raportid, milles ideaaljuhul ei tohiks ühtegi rida olla
+- ### aruanded.surmata_kivid
+  Kivitahvliga persoonid, kelle surmadaatum on nõrgalt põhjendatud - pärineb vaid RR'st ja või PR'st või on üldse põhjendamata.
+  
