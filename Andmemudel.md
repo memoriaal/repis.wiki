@@ -22,6 +22,8 @@
     * eesnimeta_persoonid
     * hermafrodiidid - nimed, mida on kasutatud nii meeste, kui naiste puhul
     * topelt_kivikirjed
+    * [surmata_kivid](https://github.com/memoriaal/repis/wiki/Aruanded#aruandedsurmata_kivid)
+
   * ### Statistika aruanded:
     * pogenikud_elukoht_vanus_sugu
 
