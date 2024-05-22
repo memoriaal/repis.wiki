@@ -2,7 +2,7 @@ Andmebaasis on kahte sorti aruannete tabelvaateid:
 - majapidamisaruanded, mille abil korda ja puhtust pidada;
 - äriaruanded avaldamiseks mõeldud arvudega.
 
-## Äriaruanded
+## [Äriaruanded](https://github.com/memoriaal/repis/wiki/Andmemudel#statistika-aruanded)
 - ### Põgenike aruanne valdade ja sugude kaupa.
 
   **Asukoht**:
@@ -14,4 +14,4 @@ Andmebaasis on kahte sorti aruannete tabelvaateid:
   **Loogika**:
   > Kirjete tabelist grupeerime persoonide normeeritud elukohtade ja sugude kaupa
 
-## Majapidamiseks
+## [Majapidamiseks](https://github.com/memoriaal/repis/wiki/Andmemudel#andmekvaliteedi-aruanded)
