@@ -9,7 +9,7 @@ Andmebaasis on kahte sorti aruannete tabelvaateid:
   > Saame teada, mitu meest ja mitu naist on meil enne väljarändamist ühe või teise elukohaga seotud
 
   **Loogika**:
-  > Kirjete tabelist grupeerime II ilmasõja põgenikud (persoonid) normeeritud elukohtade ja sugude kaupa
+  > Kirjete tabelist grupeerime II ilmasõja põgenikud (persoonid) normeeritud elukohtade ja sugude kaupa.  
   > Põgenikuks loeme persooni, kellel on linnuke lahtris `pub_wwii_ref`
 
 
