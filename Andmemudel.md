@@ -22,7 +22,7 @@
     * eesnimeta_persoonid
     * hermafrodiidid - nimed, mida on kasutatud nii meeste, kui naiste puhul
     * topelt_kivikirjed
-  * ### Statistika:
+  * ### Statistika aruanded:
     * pogenikud_elukoht_vanus_sugu
 
 * ## asukohad39
