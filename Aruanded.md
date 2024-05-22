@@ -3,16 +3,14 @@ Andmebaasis on kahte sorti aruannete tabelvaateid:
 - äriaruanded avaldamiseks mõeldud arvudega.
 
 ## [Äriaruanded](https://github.com/memoriaal/repis/wiki/Andmemudel#statistika-aruanded)
-- ### Põgenike aruanne valdade ja sugude kaupa.
-
-  **Asukoht**:
-  > aruanded.pogenikud_elukoht_vanus_sugu
+- ### aruanded.pogenikud_elukoht_vanus_sugu - Põgenike aruanne valdade ja sugude kaupa.
 
   **Eesmärk**:
-  > Saame teada, mitu meest ja mitu naist on meil ühe või teise elukohaga seotud
+  > Saame teada, mitu meest ja mitu naist on meil enne väljarändamist ühe või teise elukohaga seotud
 
   **Loogika**:
-  > Kirjete tabelist grupeerime persoonide normeeritud elukohtade ja sugude kaupa
+  > Kirjete tabelist grupeerime II ilmasõja põgenikud (persoonid) normeeritud elukohtade ja sugude kaupa
+  > Põgenikuks loeme persooni, kellel on linnuke lahtris `pub_wwii_ref`
 
 
 ## [Majapidamiseks](https://github.com/memoriaal/repis/wiki/Andmemudel#andmekvaliteedi-aruanded)
