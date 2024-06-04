@@ -1,3 +1,6 @@
+Andmebaas on hostitud `arendus-mi.rik.ee`
+Ligipääs sinna on vaid EMI sisevõrgust ja võtmega.
+
 # Asjassepuutuvad andmebaasid
 * ## repis
   Põhifunktsionaalsust kandev andmebaas, olulisi tabeleid:
