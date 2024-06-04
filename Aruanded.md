@@ -1,3 +1,7 @@
+## WebExpert'i aruandluskeskkond
+- on apache/php rakendus
+- ligipääsetav EMI sisevõrgus aadressil http://aruanded/we
+
 Andmebaasis on kahte sorti aruannete tabelvaateid:
 - majapidamisaruanded, mille abil korda ja puhtust pidada;
 - äriaruanded avaldamiseks mõeldud arvudega.
