@@ -1,3 +1,5 @@
+Külastusstatistika jaoks [plausible.io](https://plausible.io/sites)
+
 # [memoriaal.ee](https://memoriaal.ee)
 * Hosting: https://app.netlify.com/teams/mnemosyne/sites
   * koduleht: https://memoriaal.ee
