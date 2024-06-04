@@ -1,4 +1,5 @@
-Külastusstatistika jaoks [plausible.io](https://plausible.io/sites)
+Külastusstatistika jaoks [plausible.io](https://plausible.io/sites);  
+repis andmete publitseerimiseks [elastic](https://repis7.kb.us-east-1.aws.found.io:9243/app/monitoring#/kibana/instances/7e474aa3-3796-429d-8144-aa9657f6c5c9?_g=(cluster_uuid:a_KDLHLWSL-OkjVs2CBbMw,refreshInterval:(pause:!f,value:10000),time:(from:now-15m,to:now)))
 
 # [memoriaal.ee](https://memoriaal.ee)
 * Hosting: https://app.netlify.com/teams/mnemosyne/sites
