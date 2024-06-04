@@ -1,5 +1,9 @@
-Andmebaas on hostitud `arendus-mi.rik.ee`
-Ligipääs sinna on vaid EMI sisevõrgust ja võtmega.
+- Andmebaas on hostitud `arendus-mi.rik.ee`
+  Ligipääs sinna on vaid EMI sisevõrgust ja võtmega.
+- Keldris asub hooldusmasin mihkel-ubnt:
+  - \* * * * * /home/michelek/Documents/scripts/repis2web/repis_increment.sh >> /home/michelek/Documents/scripts/o.out
+  - 42 * * * * /home/michelek/Documents/repis/repis2git.sh 2>&1 | tee -a /home/michelek/Documents/repis/o.out
+
 
 # Asjassepuutuvad andmebaasid
 * ## repis
