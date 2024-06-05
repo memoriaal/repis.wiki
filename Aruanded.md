@@ -22,4 +22,7 @@ Andmebaasis on kahte sorti aruannete tabelvaateid:
 Osad neist on vigade või potentsiaalsete vigade raportid, milles ideaaljuhul ei tohiks ühtegi rida olla
 - ### aruanded.surmata_kivid
   Kivitahvliga persoonid, kelle surmadaatum on nõrgalt põhjendatud - pärineb vaid RR'st ja või PR'st või on üldse põhjendamata.
+- ### aruanded.vale_sooga_vanemad
+  Persoonid, kes on sugulaste tabeli järgi 'ema' või 'isa' aga sugu on määratud vastupidi.
+
   
