@@ -24,5 +24,7 @@ Osad neist on vigade või potentsiaalsete vigade raportid, milles ideaaljuhul ei
   Kivitahvliga persoonid, kelle surmadaatum on nõrgalt põhjendatud - pärineb vaid RR'st ja või PR'st või on üldse põhjendamata.
 - ### aruanded.vale_sooga_vanemad
   Persoonid, kes on sugulaste tabeli järgi 'ema' või 'isa' aga sugu on määratud vastupidi.
+- ### aruanded.samasoolised_abikaasad
+  Persoonid, kes on sugulaste tabeli järgi 'abikaasad' aga kirjetes samasoolised.
 
   
