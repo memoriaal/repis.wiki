@@ -27,6 +27,7 @@ Osad neist on vigade või potentsiaalsete vigade raportid, milles ideaaljuhul ei
 - ### aruanded.samasoolised_abikaasad
   Persoonid, kes on sugulaste tabeli järgi 'abikaasad' aga kirjetes samasoolised.
 - ### aruanded.persoonikoodid ja aruanded.persoonikirjed
-  Andmete ekspordiks välistesse töökeskkondadesse. Asjassepuutuvad persoonikoodid salvesta esimesse tabelisse; teisest tabelist saad ekspordikõlblikud persooniread koos asjassepuutuvate kirjetega.
+  Andmete ekspordiks välistesse töökeskkondadesse. Asjassepuutuvad persoonikoodid salvesta esimesse tabelisse; teisest tabelist saad ekspordikõlblikud persooniread koos asjassepuutuvate kirjetega.  
+  nt. https://github.com/memoriaal/repis/issues/31
 
   
