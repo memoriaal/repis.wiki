@@ -6,7 +6,7 @@ Andmebaasis on kahte sorti aruannete tabelvaateid:
 - majapidamisaruanded, mille abil korda ja puhtust pidada;
 - äriaruanded avaldamiseks mõeldud arvudega.
 
-## [Äriaruanded](https://github.com/memoriaal/repis/wiki/Andmemudel#statistika-aruanded)
+## Äriaruanded
 - ### aruanded.pogenikud_elukoht_vanus_sugu - Põgenike aruanne valdade ja sugude kaupa.
 
   **Eesmärk**:
@@ -17,7 +17,7 @@ Andmebaasis on kahte sorti aruannete tabelvaateid:
   > Põgenikuks loeme persooni, kellel on linnuke lahtris `pub_wwii_ref`
 
 
-## [Majapidamiseks](https://github.com/memoriaal/repis/wiki/Andmemudel#andmekvaliteedi-aruanded)
+## Majapidamiseks
 
 Osad neist on vigade või potentsiaalsete vigade raportid, milles ideaaljuhul ei tohiks ühtegi rida olla
 - ### aruanded.surmata_kivid
